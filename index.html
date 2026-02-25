@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather_forecast</title>
+    <link rel="stylesheet" href="css1.css">
+</head>
+<body>
+    <div class="container">
+        <h1 style="padding: 10%;">Weather Forecast</h1>
+        <form>
+            <label for="city"></label>
+            <input placeholder="city" name="city" id="city">
+            <button style="border-radius: 6px;" type="button" onclick="weather()">search</button>
+        </form>
+        <p style="color: rgb(35, 37, 49);" id="head1"></p>
+        <p id="humidity"></p>
+        <p id="pressure"></p>
+        <p style="color: red;" id="err"></p>
+        <br><br>
+    </div>
+    <script src="weather.js"></script>
+</body>
+</html>
